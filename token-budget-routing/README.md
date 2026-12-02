@@ -22,6 +22,7 @@ Data snapshot: **December 2026** (Artificial Analysis Intelligence Index v5, off
 | [01-benchmark-and-quota-economics.md](./01-benchmark-and-quota-economics.md) | Pay-per-dollar vs. flat token-cap tables across Gemini reasoning levels, diminishing-returns math, and an uncontaminated benchmark correlation guide (`MaxxBench`, `LiveBench`, `Terminal-Bench`, `Aider`, `Arena-Hard`). |
 | [02-local-usage-telemetry.md](./02-local-usage-telemetry.md) | Real-world proof from 72 local Antigravity sessions correlated directly against public benchmarks, plus a reusable Python audit script. |
 | [03-agentic-routing-and-configs.md](./03-agentic-routing-and-configs.md) | Portable 3-lane routing rules, `/compact` vs. fork vs. fresh-thread matrix, `/pseudocode` Stage 1→2 handoff pattern, and adaptation notes for **Antigravity**, **Claude Code**, and **Codex**. |
+| [04-modern-cli-tooling-and-hooks.md](./04-modern-cli-tooling-and-hooks.md) | Modern CLI toolchain (`rg`, `fd`, `bat`, `ast-grep`, `ruplacer`, `sd`, `jq`/`sponge`, `yq`, `uv`/`mise`/`just`, `ruff`/`biome`), `jcodemunch` MCP, lifecycle hooks, and permission baseline. |
 | [examples/session_budget_guard.py](./examples/session_budget_guard.py) | Zero-token `PostInvocation` hook that tracks live steps/tokens and warns once per tier (`/compact`, fresh thread, and `High`/`Xhigh` step-down). |
 
 ---
