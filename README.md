@@ -1,5 +1,7 @@
 # Token-Budget Routing & Agentic Config Quickstart
 
+Use this repository as a starting point for ideas and pointers into improving your agentic environment.
+
 TL;DR: Check price/performance ratio in your models, gemini hydrogen despite being cheaper than neon on paper it equalizes with it due to 2x output amount.
 
 Configuring dynamic model selection and delegation is best, don't let a high reasoning model explore repositories.
